@@ -40,7 +40,6 @@ public abstract class Usuario {
         this.id = id;
     }
 
-    @Enumerated(EnumType.STRING)
     public String getNome() {
         return nome;
     }

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.vivamamadsc.vivamamadsc.PacienteTest" time="4.151" tests="2" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Neto Pereira\Desktop\Neto\IFPE\5-PERIODO\DSC\atv-1\VivaMama\target\test-classes;C:\Users\Neto Pereira\Desktop\Neto\IFPE\5-PERIODO\DSC\atv-1\VivaMama\target\classes;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\eclipselink\4.0.4\eclipselink-4.0.4.jar;C:\Users\Neto Pereira\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\Neto Pereira\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\Neto Pereira\.m2\repository\com\sun\xml\bind\jaxb-xjc\4.0.5\jaxb-xjc-4.0.5.jar;C:\Users\Neto Pereira\.m2\repository\com\sun\xml\bind\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\Neto Pereira\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.jpa\4.0.4\org.eclipse.persistence.jpa-4.0.4.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.asm\9.7.0\org.eclipse.persistence.asm-9.7.0.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.core\4.0.4\org.eclipse.persistence.core-4.0.4.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.jpa.jpql\4.0.4\org.eclipse.persistence.jpa.jpql-4.0.4.jar;C:\Users\Neto Pereira\.m2\repository\org\apache\derby\derbyclient\10.16.1.1\derbyclient-10.16.1.1.jar;C:\Users\Neto Pereira\.m2\repository\org\apache\derby\derbyshared\10.16.1.1\derbyshared-10.16.1.1.jar;C:\Users\Neto Pereira\.m2\repository\org\apache\derby\derbytools\10.16.1.1\derbytools-10.16.1.1.jar;C:\Users\Neto Pereira\.m2\repository\org\apache\derby\derby\10.17.1.0\derby-10.17.1.0.jar;C:\Users\Neto Pereira\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Neto Pereira\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Neto Pereira\.m2\repository\org\dbunit\dbunit\2.8.0\dbunit-2.8.0.jar;C:\Users\Neto Pereira\.m2\repository\org\slf4j\slf4j-api\1.7.25\slf4j-api-1.7.25.jar;C:\Users\Neto Pereira\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\Neto Pereira\.m2\repository\org\postgresql\postgresql\42.3.1\postgresql-42.3.1.jar;C:\Users\Neto Pereira\.m2\repository\org\checkerframework\checker-qual\3.5.0\checker-qual-3.5.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\jdbc\ojdbc8\19.3.0.0\ojdbc8-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\jdbc\ucp\19.3.0.0\ucp-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\security\oraclepki\19.3.0.0\oraclepki-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\security\osdt_cert\19.3.0.0\osdt_cert-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\security\osdt_core\19.3.0.0\osdt_core-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\ha\simplefan\19.3.0.0\simplefan-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\ha\ons\19.3.0.0\ons-19.3.0.0.jar;"/>
+    <property name="java.vm.vendor" value="Azul Systems, Inc."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="http://www.azul.com/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="user.country" value="BR"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Apache NetBeans\jdk\bin"/>
+    <property name="sun.java.command" value="C:\Users\Neto Pereira\AppData\Local\Temp\surefire7810451788973970209\surefirebooter-20251105150424526_3.jar C:\Users\Neto Pereira\AppData\Local\Temp\surefire7810451788973970209 2025-11-05T15-04-24_087-jvmRun1 surefire-20251105150424526_1tmp surefire_0-20251105150424526_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="com.vivamamadsc.vivamamadsc.PacienteTest"/>
+    <property name="surefire.test.class.path" value="C:\Users\Neto Pereira\Desktop\Neto\IFPE\5-PERIODO\DSC\atv-1\VivaMama\target\test-classes;C:\Users\Neto Pereira\Desktop\Neto\IFPE\5-PERIODO\DSC\atv-1\VivaMama\target\classes;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\eclipselink\4.0.4\eclipselink-4.0.4.jar;C:\Users\Neto Pereira\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\Neto Pereira\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\Neto Pereira\.m2\repository\com\sun\xml\bind\jaxb-xjc\4.0.5\jaxb-xjc-4.0.5.jar;C:\Users\Neto Pereira\.m2\repository\com\sun\xml\bind\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\Neto Pereira\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.jpa\4.0.4\org.eclipse.persistence.jpa-4.0.4.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.asm\9.7.0\org.eclipse.persistence.asm-9.7.0.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.core\4.0.4\org.eclipse.persistence.core-4.0.4.jar;C:\Users\Neto Pereira\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.jpa.jpql\4.0.4\org.eclipse.persistence.jpa.jpql-4.0.4.jar;C:\Users\Neto Pereira\.m2\repository\org\apache\derby\derbyclient\10.16.1.1\derbyclient-10.16.1.1.jar;C:\Users\Neto Pereira\.m2\repository\org\apache\derby\derbyshared\10.16.1.1\derbyshared-10.16.1.1.jar;C:\Users\Neto Pereira\.m2\repository\org\apache\derby\derbytools\10.16.1.1\derbytools-10.16.1.1.jar;C:\Users\Neto Pereira\.m2\repository\org\apache\derby\derby\10.17.1.0\derby-10.17.1.0.jar;C:\Users\Neto Pereira\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Neto Pereira\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Neto Pereira\.m2\repository\org\dbunit\dbunit\2.8.0\dbunit-2.8.0.jar;C:\Users\Neto Pereira\.m2\repository\org\slf4j\slf4j-api\1.7.25\slf4j-api-1.7.25.jar;C:\Users\Neto Pereira\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\Neto Pereira\.m2\repository\org\postgresql\postgresql\42.3.1\postgresql-42.3.1.jar;C:\Users\Neto Pereira\.m2\repository\org\checkerframework\checker-qual\3.5.0\checker-qual-3.5.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\jdbc\ojdbc8\19.3.0.0\ojdbc8-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\jdbc\ucp\19.3.0.0\ucp-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\security\oraclepki\19.3.0.0\oraclepki-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\security\osdt_cert\19.3.0.0\osdt_cert-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\security\osdt_core\19.3.0.0\osdt_core-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\ha\simplefan\19.3.0.0\simplefan-19.3.0.0.jar;C:\Users\Neto Pereira\.m2\repository\com\oracle\database\ha\ons\19.3.0.0\ons-19.3.0.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Neto Pereira"/>
+    <property name="user.language" value="pt"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Apache NetBeans\jdk"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Neto Pereira\Desktop\Neto\IFPE\5-PERIODO\DSC\atv-1\VivaMama"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Neto Pereira\AppData\Local\Temp\surefire7810451788973970209\surefirebooter-20251105150424526_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.2+12"/>
+    <property name="user.name" value="Neto Pereira"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Zulu24.32+13-CA"/>
+    <property name="maven.ext.class.path" value="C:\Program Files\Apache NetBeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\Neto Pereira\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="http://www.azul.com/support/"/>
+    <property name="java.io.tmpdir" value="C:\Users\NETOPE~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="user.dir" value="C:\Users\Neto Pereira\Desktop\Neto\IFPE\5-PERIODO\DSC\atv-1\VivaMama"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Apache NetBeans\jdk\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\apache-maven-3.9.9\bin;C:\Users\Neto Pereira\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-21\bin;C:\Program Files\Docker\Docker\resources\bin;C:\poppler-24.08.0\Library\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Neto Pereira\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Neto Pereira\AppData\Local\Programs\Python\Python313\;C:\Users\Neto Pereira\AppData\Local\Microsoft\WindowsApps;C:\Users\Neto Pereira\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Neto Pereira\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Users\Neto Pereira\.dotnet\tools;C:\Program Files\MySQL\MySQL Server 8.0\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Azul Systems, Inc."/>
+    <property name="java.vm.version" value="24.0.2+12"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="persistirUsuario" classname="com.vivamamadsc.vivamamadsc.PacienteTest" time="0.261">
+    <system-out><![CDATA[[EL Fine]: server: 2025-11-05 15:04:26.429--Thread(Thread[#3,main,5,main])--Configured server platform: org.eclipse.persistence.platform.server.NoServerPlatform
+[EL Warning]: 2025-11-05 15:04:26.521--Thread(Thread[#3,main,5,main])--Java SE '24' is not fully supported yet. Report this error to the EclipseLink open source project. (There is no English translation for this message.)
+[EL Fine]: 2025-11-05 15:04:26.522--Thread(Thread[#3,main,5,main])--Generating bytecode for Java SE '23'. (There is no English translation for this message.)
+[EL Config]: metadata: 2025-11-05 15:04:26.692--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The access type for the persistent class [class com.vivamamadsc.vivamamadsc.Usuario] is set to [FIELD].
+[EL Config]: metadata: 2025-11-05 15:04:26.747--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The access type for the persistent class [class com.vivamamadsc.vivamamadsc.Paciente] is set to [FIELD].
+[EL Config]: metadata: 2025-11-05 15:04:26.749--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The alias name for the entity class [class com.vivamamadsc.vivamamadsc.Paciente] is being defaulted to: Paciente.
+[EL Config]: metadata: 2025-11-05 15:04:26.75--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The alias name for the entity class [class com.vivamamadsc.vivamamadsc.Usuario] is being defaulted to: Usuario.
+[EL Config]: metadata: 2025-11-05 15:04:26.754--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The table name for entity [class com.vivamamadsc.vivamamadsc.Usuario] is being defaulted to: USUARIO.
+[EL Config]: metadata: 2025-11-05 15:04:26.76--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The discriminator column name for the root inheritance class [com.vivamamadsc.vivamamadsc.Usuario] is being defaulted to: DTYPE.
+[EL Config]: metadata: 2025-11-05 15:04:26.791--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The column name for element [senha] is being defaulted to: SENHA.
+[EL Config]: metadata: 2025-11-05 15:04:26.794--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The column name for element [tipo] is being defaulted to: TIPO.
+[EL Config]: metadata: 2025-11-05 15:04:26.799--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The column name for element [nome] is being defaulted to: NOME.
+[EL Config]: metadata: 2025-11-05 15:04:26.8--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The column name for element [id] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-05 15:04:26.8--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The column name for element [email] is being defaulted to: EMAIL.
+[EL Config]: metadata: 2025-11-05 15:04:26.801--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The table name for entity [class com.vivamamadsc.vivamamadsc.Paciente] is being defaulted to: PACIENTE.
+[EL Config]: metadata: 2025-11-05 15:04:26.804--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The primary key column name for the inheritance class [class com.vivamamadsc.vivamamadsc.Paciente] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-05 15:04:26.804--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The foreign key column name for the inheritance class [com.vivamamadsc.vivamamadsc.Paciente] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-05 15:04:26.805--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--The column name for element [dataNascimento] is being defaulted to: DATANASCIMENTO.
+[EL Info]: 2025-11-05 15:04:27.04--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--EclipseLink, version: Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7
+[EL Fine]: connection: 2025-11-05 15:04:27.048--ServerSession(262457445)--Connection(1231799381)--Thread(Thread[#3,main,5,main])--connecting(DatabaseLogin(
+	platform=>DerbyPlatform
+	user name=> "vivamama"
+	datasource URL=> "jdbc:derby:memory:vivamamadsc;create=true"
+))
+[EL Config]: connection: 2025-11-05 15:04:28.643--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--Connected: jdbc:derby:memory:vivamamadsc
+	User: vivamama
+	Database: Apache Derby  Version: 10.17.1.0 - (1913217)
+	Driver: Apache Derby Embedded JDBC Driver  Version: 10.17.1.0 - (1913217)
+[EL Fine]: connection: 2025-11-05 15:04:28.757--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--/file:/C:/Users/Neto Pereira/Desktop/Neto/IFPE/5-PERIODO/DSC/atv-1/VivaMama/target/classes/_vivamamadsc login successful
+[EL Fine]: sql: 2025-11-05 15:04:28.81--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--ALTER TABLE PACIENTE DROP CONSTRAINT FK_PACIENTE_ID
+[EL Fine]: sql: 2025-11-05 15:04:28.97--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.046--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: ALTER TABLE PACIENTE DROP CONSTRAINT FK_PACIENTE_ID
+Query: DataModifyQuery(sql="ALTER TABLE PACIENTE DROP CONSTRAINT FK_PACIENTE_ID")
+[EL Fine]: sql: 2025-11-05 15:04:29.054--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE USUARIO
+[EL Fine]: sql: 2025-11-05 15:04:29.058--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.059--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE USUARIO
+Query: DataModifyQuery(sql="DROP TABLE USUARIO")
+[EL Fine]: sql: 2025-11-05 15:04:29.059--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE PACIENTE
+[EL Fine]: sql: 2025-11-05 15:04:29.062--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.063--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE PACIENTE
+Query: DataModifyQuery(sql="DROP TABLE PACIENTE")
+[EL Fine]: sql: 2025-11-05 15:04:29.064--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE USUARIO
+[EL Fine]: sql: 2025-11-05 15:04:29.068--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.069--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE USUARIO
+Query: DataModifyQuery(sql="DROP TABLE USUARIO")
+[EL Fine]: sql: 2025-11-05 15:04:29.071--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE PACIENTE
+[EL Fine]: sql: 2025-11-05 15:04:29.073--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.074--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE PACIENTE
+Query: DataModifyQuery(sql="DROP TABLE PACIENTE")
+[EL Fine]: sql: 2025-11-05 15:04:29.075--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE USUARIO
+[EL Fine]: sql: 2025-11-05 15:04:29.078--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.078--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE USUARIO
+Query: DataModifyQuery(sql="DROP TABLE USUARIO")
+[EL Fine]: sql: 2025-11-05 15:04:29.079--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE PACIENTE
+[EL Fine]: sql: 2025-11-05 15:04:29.082--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.083--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE PACIENTE
+Query: DataModifyQuery(sql="DROP TABLE PACIENTE")
+[EL Fine]: sql: 2025-11-05 15:04:29.085--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE USUARIO
+[EL Fine]: sql: 2025-11-05 15:04:29.087--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.088--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE USUARIO
+Query: DataModifyQuery(sql="DROP TABLE USUARIO")
+[EL Fine]: sql: 2025-11-05 15:04:29.089--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE PACIENTE
+[EL Fine]: sql: 2025-11-05 15:04:29.091--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.092--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE PACIENTE
+Query: DataModifyQuery(sql="DROP TABLE PACIENTE")
+[EL Fine]: sql: 2025-11-05 15:04:29.094--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE USUARIO
+[EL Fine]: sql: 2025-11-05 15:04:29.096--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.097--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE USUARIO
+Query: DataModifyQuery(sql="DROP TABLE USUARIO")
+[EL Fine]: sql: 2025-11-05 15:04:29.098--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--DROP TABLE PACIENTE
+[EL Fine]: sql: 2025-11-05 15:04:29.099--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-05 15:04:29.1--ServerSession(262457445)--Thread(Thread[#3,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: Schema 'VIVAMAMA' does not exist
+Error Code: 30000
+Call: DROP TABLE PACIENTE
+Query: DataModifyQuery(sql="DROP TABLE PACIENTE")
+[EL Fine]: sql: 2025-11-05 15:04:29.102--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--CREATE TABLE USUARIO (ID BIGINT GENERATED BY DEFAULT AS IDENTITY NOT NULL, DTYPE VARCHAR(31), EMAIL VARCHAR(255) UNIQUE, NOME VARCHAR(255), SENHA VARCHAR(255), TIPO VARCHAR(255), PRIMARY KEY (ID))
+[EL Fine]: sql: 2025-11-05 15:04:29.186--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--CREATE TABLE PACIENTE (ID BIGINT NOT NULL, DATANASCIMENTO DATE, HISTORICOFAMILIAR CLOB(2147483647), PRIMARY KEY (ID))
+[EL Fine]: sql: 2025-11-05 15:04:29.21--ServerSession(262457445)--Connection(463381475)--Thread(Thread[#3,main,5,main])--ALTER TABLE PACIENTE ADD CONSTRAINT FK_PACIENTE_ID FOREIGN KEY (ID) REFERENCES USUARIO (ID)
+[EL Fine]: sql: 2025-11-05 15:04:29.724--ClientSession(726107869)--Connection(463381475)--Thread(Thread[#3,main,5,main])--INSERT INTO USUARIO (EMAIL, NOME, SENHA, TIPO, DTYPE) VALUES (?, ?, ?, ?, ?)
+	bind => [beltrano@gmail.com, Beltrano da Silva, teste, PACIENTE, Paciente]
+[EL Fine]: sql: 2025-11-05 15:04:29.848--ClientSession(726107869)--Connection(463381475)--Thread(Thread[#3,main,5,main])--INSERT INTO PACIENTE (DATANASCIMENTO, HISTORICOFAMILIAR, ID) VALUES (?, ?, ?)
+	bind => [1981-02-25, Sem histórico familiar., 1]
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="consultarUsuario" classname="com.vivamamadsc.vivamamadsc.PacienteTest" time="0.02"/>
+</testsuite>

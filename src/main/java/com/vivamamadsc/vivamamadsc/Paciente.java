@@ -11,15 +11,14 @@ import jakarta.persistence.Temporal;
 import jakarta.persistence.TemporalType;
 import java.util.Date;
 
-
 @Entity
 public class Paciente extends Usuario {
-    
-@Temporal(TemporalType.DATE)
+
+    @Temporal(TemporalType.DATE)
     private Date dataNascimento;
-    
-@Lob
-@Column(name = "HISTORICOFAMILIAR")
+
+    @Lob
+    @Column(name = "HISTORICOFAMILIAR")
     private String historicoFamiliar;
 
     public Paciente() {
@@ -41,5 +40,5 @@ public class Paciente extends Usuario {
     public void setHistoricoFamiliar(String historicoFamiliar) {
         this.historicoFamiliar = historicoFamiliar;
     }
- 
+
 }

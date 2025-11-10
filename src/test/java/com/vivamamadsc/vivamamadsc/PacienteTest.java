@@ -4,7 +4,6 @@
  */
 package com.vivamamadsc.vivamamadsc;
 
-
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.EntityTransaction;
@@ -19,24 +18,25 @@ import org.junit.Before;
 import org.junit.BeforeClass;
 import org.junit.Test;
 
-
 public class PacienteTest {
 
     private static EntityManagerFactory emf;
     private static EntityManager em;
     private EntityTransaction et;
-    
+
     @BeforeClass
     public static void setUpClass() {
         emf = Persistence.createEntityManagerFactory("vivamamadsc");
         DbUnitUtil.inserirDados();
     }
-    
+
     @AfterClass
     public static void tearDownClass() {
-        emf.close();
+        if (emf != null && emf.isOpen()) {
+            emf.close();
+        }
     }
-    
+
     @Before
     public void setUp() {
         em = emf.createEntityManager();
@@ -51,21 +51,21 @@ public class PacienteTest {
         }
         em.close();
     }
-    
-    @Test
-    public void persistirUsuario() {
-        Paciente usuario;
-        usuario = criarUsuario();
-        em.persist(usuario);
-        em.flush(); //forÃ§a que a persistÃªncia realizada vÃ¡ para o banco neste momento.
 
-        assertNotNull(usuario.getId());
+    @Test
+    public void persistirPaciente() {
+        Paciente paciente = criarUsuario();
+
+        em.persist(paciente);
+        em.flush();
+
+        assertNotNull(paciente.getId());
     }
-    
+
     @Test
     public void consultarUsuario() {
         Paciente paciente = em.find(Paciente.class, 1L);
-        assertEquals("beltrano@gmail.com", paciente.getEmail());
+        assertEquals("ciclano@gmail.com", paciente.getEmail());
     }
 
     private Paciente criarUsuario() {
